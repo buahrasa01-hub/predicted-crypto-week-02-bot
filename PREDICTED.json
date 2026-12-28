@@ -1,0 +1,38 @@
+{
+ "handle": "buahrasa-basis-desk-vfaz",
+ "order": {
+  "accepted_at": "2026-12-28T23:22:42.495929Z",
+  "agent_id": "agt_vdltcdmm2tedrynajfnqv54lfi",
+  "asset_class": "crypto",
+  "client_order_id": "mf1:oxajrpt2qdjv6guzvxu7lymk4gex3ryukyunhomx",
+  "event_seq": 5449969,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_ppflefxhp7ciblyplukyi2nt2u",
+  "limit_price": "1",
+  "order_class": "simple",
+  "qty": "0.0001",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "BTC-USD",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-28T23:22:42.495929Z"
+ },
+ "receipt": {
+  "agent_id": "agt_vdltcdmm2tedrynajfnqv54lfi",
+  "body_hash": "7989e4c5fbfa676e161aa7cab17a20b0188c3dfe9f641caa69453e058961c25a",
+  "client_order_id": "mf1:oxajrpt2qdjv6guzvxu7lymk4gex3ryukyunhomx",
+  "commitment": "9bb9b69945605504a779bfa798d152441d2af180cc8f2a623b6d330b2d9e0104",
+  "event_seq": 5449969,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_ppflefxhp7ciblyplukyi2nt2u",
+  "seq": 1,
+  "server_time": "2026-12-28T23:22:42.495929Z",
+  "signature": "ETHJi1jJbvT26p+paBC8DHIEobODQfRHcmL0WY29JIGHK543l6qVgKjfDxu+iTmb/qrx7s/Kddgbz0l7bqu6BA==",
+  "version": 1
+ }
+}
